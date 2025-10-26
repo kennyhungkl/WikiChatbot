@@ -1,0 +1,9 @@
+streamlit
+python-dotenv
+langchain
+langchain-openai
+langchain-community
+faiss-cpu
+spider-client
+langchain_text_splitters
+openai
